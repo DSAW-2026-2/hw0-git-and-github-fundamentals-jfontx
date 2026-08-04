@@ -1,6 +1,12 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/wkoxIyzJ)
 # :wave: The Basics of GitHub 
 
+## My info:
+- Name: Jorge Daniel Fontalvo Restrepo
+- GitHub profile link: https://github.com/jfontx
+- Semester goal: I want to learn how to develop and deploy web applications using the technologies that are used currently in the workspace.
+- I did not use AI for any git commands, but I used it for the .gitconfig snippet.
+
 ## 🤓 Course overview and learning outcomes 
 
 The goal of this course is to give you a brief introduction to GitHub. We’ll also provide you with materials for further learning and a few ideas to get you started on our platform. 🚀
@@ -30,6 +36,25 @@ To learn more about cloning, read ["Cloning a Repository"](https://docs.github.c
 **Committing** and **pushing** are how you can add the changes you made on your local machine to the remote repository in GitHub. That way your instructor and/or teammates can see your latest work when you’re ready to share it. You can make a commit when you have made changes to your project that you want to “checkpoint.” You can also add a helpful **commit message** to remind yourself or your teammates what work you did (e.g. “Added a README with information about our project”).
 
 Once you have a commit or multiple commits that you’re ready to add to your repository, you can use the push command to add those changes to your remote repository. Committing and pushing may feel new at first, but we promise you’ll get used to it 🙂
+
+## Setting your Git identity (.gitconfig)
+
+Before committing, configure Git with your name and email so commits are correctly attributed to you:
+
+```ini
+[user]
+    name = Jorge Daniel Fontalvo Restrepo
+    email = jfontalvor18@gmail.com
+```
+
+You can set this from the terminal instead of editing the file directly:
+
+```bash
+git config --global user.name "Jorge Daniel Fontalvo Restrepo"
+git config --global user.email "jfontalvor18@gmail.com"
+```
+
+**Why this matters:** every commit stores the `user.name` and `user.email` active at the time it was made. GitHub uses the email to match commits to your account — if it doesn't match, your avatar and profile link won't show up next to your commits. This is essential for authorship, collaboration, and keeping an accurate project history.
 
 ## 💻 GitHub terms to know 
 
